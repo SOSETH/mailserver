@@ -87,8 +87,7 @@
 # Feel free to clean the command up...
 - name: Load postfix version
   ansible.builtin.shell: |
-    set -o pipefail
-    postconf -d mail_version | awk -F= '{print $2}' | sed 's/ //g'
+    bash -c 'set -o pipefail && postconf -d mail_version | awk -F= "{print $2}" | sed "s/ //g"'
   register: mailserver_postfix_version
   changed_when: false
   check_mode: false
