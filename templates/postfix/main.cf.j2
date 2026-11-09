@@ -243,6 +243,9 @@ local_recipient_maps = proxy:ldap:/etc/postfix/ldap-map.cf
 # This will be required for mailman and is useful for custom sieve scripts
 recipient_delimiter = +
 
+# Anonymize client IP address, user agent etc. for outbound mail.
+smtp_header_checks = regexp:/etc/postfix/anonymize-headers
+
 
 # Disabled features that are in the main config file per default
 # relay_recipient_maps = hash:/etc/postfix/relay_recipients

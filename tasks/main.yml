@@ -102,6 +102,7 @@
     group: root
     mode: "0644"
   with_items:
+    - anonymize-headers
     - main.cf
     - master.cf
     - mysql-aliases.cf
