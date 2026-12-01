@@ -76,7 +76,7 @@ mailserver_dovecot_greeting: "Dovecot ready."
 # is not available in the chroot...
 mailserver_db_mysql_hosts: ["127.0.0.1"]
 mailserver_db_mysql_user: "maildbuser"
-mailserver_db_mysql_password: "maildbuser"
+mailserver_db_mysql_password: "{{ vault_mailserver_db_mysql_password }}"
 mailserver_db_mysql_db: "mails"
 
 # Mailbox location
